@@ -13,3 +13,8 @@ public final class Autos {
         );
     }
 }
+
+//path planner library
+//build autonomous routine
+// from starting corner to center of field to middle of blue field
+// then add swerving and other fancy stuff
